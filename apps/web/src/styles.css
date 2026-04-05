@@ -1,0 +1,409 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(242, 199, 133, 0.45), transparent 30%),
+    radial-gradient(circle at right, rgba(112, 154, 255, 0.22), transparent 28%),
+    linear-gradient(180deg, #f6f0e8 0%, #f3f5f7 100%);
+  color: #1b2430;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  background: #1f5eff;
+  color: #fff;
+  cursor: pointer;
+  padding: 0.8rem 1.2rem;
+}
+
+button.ghost {
+  background: #e8edf9;
+  color: #294066;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.page-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 24px 0 56px;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: 220px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  border: 1px solid rgba(27, 36, 48, 0.08);
+  border-radius: 24px;
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 40px rgba(34, 48, 78, 0.08);
+}
+
+.topbar h1,
+.hero h2,
+.section-head h2,
+.product-info h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nav,
+.actions,
+.toolbar,
+.action-row,
+.tag-row,
+.meta-line,
+.price-row,
+.bar-labels {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #617083;
+}
+
+.nav a.active,
+.nav a:hover {
+  background: #132238;
+  color: #fff;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7e5b26;
+  font-size: 0.78rem;
+}
+
+.stack {
+  display: grid;
+  gap: 24px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 32px;
+  border-radius: 32px;
+  background: linear-gradient(135deg, rgba(12, 25, 46, 0.95), rgba(44, 84, 155, 0.82));
+  color: #fff;
+}
+
+.hero p {
+  max-width: 60ch;
+}
+
+.hero-card,
+.card-panel,
+.table-card,
+.chart-card,
+.conversation-list,
+.chat-panel {
+  border: 1px solid rgba(27, 36, 48, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 18px 40px rgba(34, 48, 78, 0.08);
+}
+
+.hero-card {
+  padding: 24px;
+  color: #12233f;
+}
+
+.toolbar input,
+.toolbar select,
+.actions select,
+.chat-header input,
+.composer input {
+  padding: 14px 16px;
+  border: 1px solid rgba(27, 36, 48, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.toolbar {
+  padding: 18px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(27, 36, 48, 0.08);
+}
+
+.grid.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 30px rgba(34, 48, 78, 0.08);
+}
+
+.card img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+}
+
+.meta-line {
+  justify-content: space-between;
+  color: #617083;
+  font-size: 0.92rem;
+}
+
+.price-row {
+  justify-content: space-between;
+}
+
+.product-layout,
+.chat-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+}
+
+.gallery,
+.gallery-strip,
+.stats-grid,
+.mini-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.gallery > img {
+  height: 460px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.gallery-strip {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery-strip img,
+.mini-card img {
+  height: 120px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.product-info {
+  padding: 24px;
+}
+
+.price-large {
+  display: block;
+  font-size: 2rem;
+  color: #d45500;
+}
+
+.tag-row span {
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: #eef3fb;
+}
+
+.mini-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.mini-card {
+  display: grid;
+  gap: 8px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.stat-card {
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #fff8ef, #eef4ff);
+}
+
+.stat-card strong {
+  font-size: 1.8rem;
+}
+
+.chart-card {
+  padding: 24px;
+}
+
+.bar-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  gap: 20px;
+  height: 240px;
+}
+
+.bar-group div {
+  border-radius: 24px 24px 10px 10px;
+  background: linear-gradient(180deg, #2a6cf0, #13306a);
+}
+
+.table-card {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(27, 36, 48, 0.08);
+}
+
+.chat-layout {
+  min-height: 600px;
+}
+
+.conversation-list {
+  padding: 20px;
+}
+
+.conversation-item {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 18px;
+  margin-top: 12px;
+  background: #edf2f9;
+}
+
+.conversation-item.active {
+  background: #132238;
+  color: #fff;
+}
+
+.chat-panel {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.chat-header,
+.composer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 18px;
+}
+
+.chat-header {
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(27, 36, 48, 0.08);
+}
+
+.messages {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.bubble {
+  max-width: 72%;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #edf2f9;
+}
+
+.bubble.self {
+  justify-self: end;
+  background: #152b53;
+  color: #fff;
+}
+
+.composer {
+  border-top: 1px solid rgba(27, 36, 48, 0.08);
+}
+
+.composer input {
+  flex: 1;
+}
+
+@media (max-width: 960px) {
+  .topbar,
+  .hero,
+  .product-layout,
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .grid.cards,
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    width: min(100% - 20px, 100%);
+  }
+
+  .grid.cards,
+  .stats-grid,
+  .gallery-strip,
+  .mini-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    padding: 18px;
+  }
+
+  .card img,
+  .gallery > img {
+    height: 260px;
+  }
+}
